@@ -1,0 +1,113 @@
+{
+  "schema_version": "2.0",
+  "spreadsheet_id": "1E9MrvDlFdCEpLQ8RbARLi8gSomQaYWb25Kxik_xIIdc",
+  "captured_at": "2026-12-01",
+  "version": "2026-12-01-repair-r1",
+  "sheets": [
+    {
+      "name": "00_使用導覽",
+      "file": "sheet-00.json",
+      "sha256": "49b5dc8134c3b4ee48d14e09235e1785211bff37f9c46939fb605b7acfa3737e"
+    },
+    {
+      "name": "01_分類與任務",
+      "file": "sheet-01.json",
+      "sha256": "6b6758ad9bb2b715c01b44b5a40a1cc954f72d5fcd0a19e055824b04d1a677ea"
+    },
+    {
+      "name": "02_提示詞總庫",
+      "file": "sheet-02.json",
+      "sha256": "825e1bdac01321c6bf980432fc18f7be2356cd75de8edb4c9a629653184e78bb"
+    },
+    {
+      "name": "03_組合工作流",
+      "file": "sheet-03.json",
+      "sha256": "ef3e0f0a55ff407372bb2b08bf439e73b37e53fa9993223c37b8e579f1b1edb1"
+    },
+    {
+      "name": "04_模型能力",
+      "file": "sheet-04.json",
+      "sha256": "c07a7d147fbfccf5589def59b174312afe993224e19fdc75e12a9b8c83fbb004"
+    },
+    {
+      "name": "05_來源登錄",
+      "file": "sheet-05.json",
+      "sha256": "219cd9881df883785d55133fb1103fc1a888e56638469a7382c2c990211a49bd"
+    },
+    {
+      "name": "06_實測與失敗",
+      "file": "sheet-06.json",
+      "sha256": "994cd0aa3f31d165773bb9a052319cad88267a17774c611185fd392fd5bc483a"
+    },
+    {
+      "name": "07_缺口與待辦",
+      "file": "sheet-07.json",
+      "sha256": "8a1031cbcba99d04fae7410005a05d4e0c4feeeeb9334a4a28e571ce4c529768"
+    },
+    {
+      "name": "08_更新日誌",
+      "file": "sheet-08.json",
+      "sha256": "cd721bb3336a44825527d01ef045fe9fffc6a1722e634c873afa8d6e108fce1d"
+    },
+    {
+      "name": "09_更新規則",
+      "file": "sheet-09.json",
+      "sha256": "09cbba8ec73b193fca51bf13cf51a635a727d5881b3f8f14b7a181bc9f497d7f"
+    },
+    {
+      "name": "10_學習路線",
+      "file": "sheet-10.json",
+      "sha256": "f52b7c4f66f5fd1d2a0fbeebd0c27d90ab224e6a4792ea091b5ad82de0a11f25"
+    },
+    {
+      "name": "11_導演風格調用",
+      "file": "sheet-11.json",
+      "sha256": "447f50faa4a0ebd7e947b71a427ed4bc8edcfc84f1dbd8b76fb8c79171df8914"
+    },
+    {
+      "name": "12_電影鏡頭基礎",
+      "file": "sheet-12.json",
+      "sha256": "03c1592b555ea38414f3d85a860750eb15783bbd437dc796918bfdf7aefbecc9"
+    },
+    {
+      "name": "13_視覺提示詞分類",
+      "file": "sheet-13.json",
+      "sha256": "0191c773792eabb4497525e1317c031a49e6c5d5d6308169faf6b62bc83c7496"
+    },
+    {
+      "name": "14_視覺風格庫",
+      "file": "sheet-14.json",
+      "sha256": "1eecfca50d18ad7236aea8ff0a0c018746f7ab261f19468c653b7c75129afdb6"
+    },
+    {
+      "name": "17_Google影像影片產品",
+      "file": "sheet-15.json",
+      "sha256": "cb6388dbb4d856ea9e0e3b822587da3c2da2ae1eff8cee4dff4fe94e862050a8"
+    },
+    {
+      "name": "19_IG社群提示詞索引",
+      "file": "sheet-16.json",
+      "sha256": "508620419469748037529ec48c490278075b529b84238ba02f7bade201b91257"
+    },
+    {
+      "name": "22_電影配樂與AI音樂",
+      "file": "sheet-17.json",
+      "sha256": "3989f5b5cca0e040a2bd98ae1cf0c4f9b619dc4dc897638d98e1eb0712a8556d"
+    },
+    {
+      "name": "24_動態效果圖鑑",
+      "file": "sheet-18.json",
+      "sha256": "ba3321ed2a3f0b0a344b492dabe0543a48963c3bd20e0f1cc6ddb26f91968906"
+    },
+    {
+      "name": "25_電影技法中英對照",
+      "file": "sheet-19.json",
+      "sha256": "c9aa719293ca81385511bb29b7aea93ebbceedb9f031baddcef4598396c20589"
+    },
+    {
+      "name": "27_映格應用案例",
+      "file": "sheet-20.json",
+      "sha256": "acc47743ed72f10ec98c35de637b415a1bc0ca99bded0b5675bac3062413a86c"
+    }
+  ]
+}
